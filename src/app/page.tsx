@@ -12,7 +12,7 @@ export default function Home() {
       <div className="w-full max-w-md space-y-8">
         <div className="flex flex-col items-center gap-2">
           <h1 className="text-2xl font-semibold tracking-tight text-slate-300 sm:text-3xl">
-            ClickPulse
+            ClickPulse2
           </h1>
           <p className="text-sm text-slate-500">
             A simple click counter
